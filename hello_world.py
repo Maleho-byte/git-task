@@ -1,3 +1,3 @@
-greeting = "Git is awesome!"
+greeting = "Hello World!"
 
 print(greeting)
